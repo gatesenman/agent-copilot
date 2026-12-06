@@ -61,6 +61,7 @@ export SILICONFLOW_API_KEY=your-key
 
 ## 重要说明
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```

@@ -42,6 +42,7 @@ Una biblioteca de componentes Vue 3 para asistentes de IA empresariales y bancos
 
 ## Notas importantes
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```
