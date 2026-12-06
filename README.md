@@ -42,6 +42,7 @@ A Vue 3 component library for enterprise AI assistants and agentic workbenches: 
 
 ## Important notes
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```

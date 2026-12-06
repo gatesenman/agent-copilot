@@ -42,6 +42,7 @@
 
 ## Важные замечания
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```

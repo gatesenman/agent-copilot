@@ -42,6 +42,7 @@ Java 参照バックエンド付きの、企業向け Vue 3 AI エージェン�
 
 ## 注意事項
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```

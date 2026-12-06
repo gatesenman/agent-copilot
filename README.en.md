@@ -24,11 +24,13 @@ A Vue 3 component library for enterprise AI assistants and agentic workbenches: 
 
 ### Start everything (recommended)
 
-```bash
 # Start all services: Java mock backend (:8080) + front-end demo site (:3000)
+```bash
 pnpm start:all
+```
 
 # Status / stop
+```bash
 pnpm status:all
 pnpm stop:all
 ```

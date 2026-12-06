@@ -42,6 +42,7 @@ Eine Vue-3-Komponentenbibliothek für unternehmenstaugliche KI-Assistenten und A
 
 ## Wichtige Hinweise
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```

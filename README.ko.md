@@ -42,6 +42,7 @@ Java 참조 백엔드가 있는 엔터프라이즈 Vue 3 AI 에이전트 코파�
 
 ## 중요 안내
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```

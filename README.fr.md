@@ -42,6 +42,7 @@ Une bibliothèque de composants Vue 3 pour les assistants IA d'entreprise et les
 
 ## Notes importantes
 
+```bash
 - pnpm status:all
 pnpm stop:all
 ```
