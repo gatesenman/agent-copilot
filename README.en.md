@@ -8,7 +8,23 @@ A Vue 3 component library for enterprise AI assistants and agentic workbenches: 
 
 > The demo site UI is in Chinese; the components themselves ship `zh-CN` and `en-US` locales. Screenshots below are from the real demo site.
 
+## Screenshots
+
 ![Home](docs/screenshots/home.png)
+
+*Home*
+
+![Component gallery](docs/screenshots/gallery.png)
+
+*Component gallery*
+
+![Playground](docs/screenshots/playground.png)
+
+*Playground*
+
+![Protocol tests](docs/screenshots/protocol.png)
+
+*Protocol tests*
 
 ## Features
 
@@ -78,6 +94,8 @@ All 67 components grouped into 11 domains, with a full API cheat sheet (props / 
 ### Configuration playground
 
 40+ options tuned live: preview shape (workbench / chat), per-panel toggles for the top bar / left rail / right rail, input enhancements, floating widgets and agentic behaviour policies, with the configuration code generated alongside.
+
+![Playground](docs/screenshots/playground.png)
 
 ### Protocol tests
 
